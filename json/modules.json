@@ -9,7 +9,7 @@
   "description": "A collection of handy tools and tweaks for your Magisk-enabled Android device. If you're into customizing your phone, GMR makes it easy to find, download, and install Magisk modules that can enhance your device's functionality or add cool features.",
   "metadata": {
     "version": 1,
-    "timestamp": 1795934366.972433
+    "timestamp": 1795983144.193206
   },
   "modules": [
     {
@@ -35,7 +35,7 @@
       "features": {
         "post_fs_data": true
       },
-      "stars": 597,
+      "stars": 599,
       "track": {
         "type": "GIT",
         "added": null,
@@ -212,7 +212,7 @@
         "post_fs_data": true,
         "action": true
       },
-      "stars": 3562,
+      "stars": 3565,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -626,7 +626,7 @@
       "verified": false,
       "timestamp": 1786195101.0,
       "size": 9918926,
-      "stars": 1178,
+      "stars": 1180,
       "track": {
         "type": "GIT",
         "added": 1445340430.7142262,
@@ -1661,7 +1661,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 362,
+      "stars": 364,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -1952,7 +1952,7 @@
         "post_mount": true,
         "boot_completed": true
       },
-      "stars": 2810,
+      "stars": 2813,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223,
@@ -2035,7 +2035,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 273,
+      "stars": 274,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -2188,7 +2188,7 @@
         "sepolicy": true,
         "apks": true
       },
-      "stars": 6522,
+      "stars": 6524,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -2553,7 +2553,7 @@
         "zygisk": true,
         "webroot": true
       },
-      "stars": 2226,
+      "stars": 2227,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1716564516.209616,
@@ -2693,7 +2693,7 @@
         "sepolicy": true,
         "zygisk": true
       },
-      "stars": 25701,
+      "stars": 25713,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -2750,7 +2750,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 11206,
+      "stars": 11216,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
