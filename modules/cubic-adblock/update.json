@@ -3,14 +3,6 @@
   "timestamp": 1725754490.385085,
   "versions": [
     {
-      "timestamp": 1793053737.165855,
-      "version": "v3.24",
-      "versionCode": 3024,
-      "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.24_3024.zip",
-      "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.24_3024.md",
-      "size": 3704101
-    },
-    {
       "timestamp": 1793666821.274737,
       "version": "v3.25",
       "versionCode": 3025,
@@ -49,6 +41,14 @@
       "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.29_3029.zip",
       "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.29_3029.md",
       "size": 3755994
+    },
+    {
+      "timestamp": 1796693936.377184,
+      "version": "v3.30",
+      "versionCode": 3030,
+      "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.30_3030.zip",
+      "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.30_3030.md",
+      "size": 3756148
     }
   ]
 }
