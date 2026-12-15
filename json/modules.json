@@ -9,7 +9,7 @@
   "description": "A collection of handy tools and tweaks for your Magisk-enabled Android device. If you're into customizing your phone, GMR makes it easy to find, download, and install Magisk modules that can enhance your device's functionality or add cool features.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797233516.568313
+    "timestamp": 1797328253.337024
   },
   "modules": [
     {
@@ -120,7 +120,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 519,
+      "stars": 520,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1732300923.536364,
@@ -212,7 +212,7 @@
         "post_fs_data": true,
         "action": true
       },
-      "stars": 3587,
+      "stars": 3591,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -338,7 +338,7 @@
       "verified": false,
       "timestamp": 1698679366.0,
       "size": 5300707,
-      "stars": 675,
+      "stars": 676,
       "track": {
         "type": "GIT",
         "added": 1445340430.7142262,
@@ -626,7 +626,7 @@
       "verified": false,
       "timestamp": 1786195101.0,
       "size": 9918926,
-      "stars": 1186,
+      "stars": 1187,
       "track": {
         "type": "GIT",
         "added": 1445340430.7142262,
@@ -732,8 +732,8 @@
     {
       "id": "cubic-adblock",
       "name": "Cubic-AdBlock",
-      "version": "v3.30",
-      "versionCode": 3030,
+      "version": "v3.31",
+      "versionCode": 3031,
       "author": "Vaz15k",
       "description": "A simple AdBlock based on the hosts file.",
       "verified": true,
@@ -762,8 +762,8 @@
       ],
       "readme": "https://raw.githubusercontent.com/Vaz15k/Cubic-AdBlock/cubic/docs/README.md",
       "added": 0,
-      "timestamp": 1796693936.377184,
-      "size": 3756148,
+      "timestamp": 1797328238.575483,
+      "size": 3811633,
       "stars": 80,
       "track": {
         "type": "ONLINE_JSON",
@@ -773,14 +773,6 @@
         "build_metadata": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/track.yaml"
       },
       "versions": [
-        {
-          "timestamp": 1793666821.274737,
-          "version": "v3.25",
-          "versionCode": 3025,
-          "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.25_3025.zip",
-          "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.25_3025.md",
-          "size": 3737632
-        },
         {
           "timestamp": 1794273663.237955,
           "version": "v3.26",
@@ -820,6 +812,14 @@
           "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.30_3030.zip",
           "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.30_3030.md",
           "size": 3756148
+        },
+        {
+          "timestamp": 1797328238.575483,
+          "version": "v3.31",
+          "versionCode": 3031,
+          "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.31_3031.zip",
+          "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.31_3031.md",
+          "size": 3811633
         }
       ]
     },
@@ -1007,7 +1007,7 @@
         "service": true,
         "action": true
       },
-      "stars": 418,
+      "stars": 420,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -1095,7 +1095,7 @@
         "webroot": true,
         "apks": true
       },
-      "stars": 474,
+      "stars": 475,
       "track": {
         "type": "GIT",
         "added": 1445340430.7142262,
@@ -1582,7 +1582,7 @@
       "verified": false,
       "timestamp": 1749863200.0,
       "size": 866802,
-      "stars": 206,
+      "stars": 207,
       "track": {
         "type": "GIT",
         "added": 1445340430.7142262,
@@ -1661,7 +1661,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 366,
+      "stars": 367,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -1952,7 +1952,7 @@
         "post_mount": true,
         "boot_completed": true
       },
-      "stars": 2854,
+      "stars": 2857,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223,
@@ -2035,7 +2035,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 275,
+      "stars": 276,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -2188,7 +2188,7 @@
         "sepolicy": true,
         "apks": true
       },
-      "stars": 6554,
+      "stars": 6556,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -2263,7 +2263,7 @@
         "post_fs_data": true,
         "resetprop": true
       },
-      "stars": 132,
+      "stars": 133,
       "track": {
         "type": "GIT",
         "added": 1717861375.501469,
@@ -2324,7 +2324,7 @@
         "service": true,
         "apks": true
       },
-      "stars": 531,
+      "stars": 532,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -2448,7 +2448,7 @@
       "verified": false,
       "timestamp": 1712163102.0,
       "size": 5920487,
-      "stars": 82,
+      "stars": 83,
       "track": {
         "type": "GIT",
         "added": 1445340430.7142262,
@@ -2494,7 +2494,7 @@
         "post_fs_data": true,
         "zygisk": true
       },
-      "stars": 2703,
+      "stars": 2702,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1733301165.0,
@@ -2693,7 +2693,7 @@
         "sepolicy": true,
         "zygisk": true
       },
-      "stars": 25971,
+      "stars": 25991,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -2750,7 +2750,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 11468,
+      "stars": 11483,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
