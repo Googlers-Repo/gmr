@@ -9,7 +9,7 @@
   "description": "A collection of handy tools and tweaks for your Magisk-enabled Android device. If you're into customizing your phone, GMR makes it easy to find, download, and install Magisk modules that can enhance your device's functionality or add cool features.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797655057.796094
+    "timestamp": 1797680630.861551
   },
   "modules": [
     {
@@ -35,7 +35,7 @@
       "features": {
         "post_fs_data": true
       },
-      "stars": 612,
+      "stars": 613,
       "track": {
         "type": "GIT",
         "added": null,
@@ -120,7 +120,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 524,
+      "stars": 525,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1732300923.536364,
@@ -626,7 +626,7 @@
       "verified": false,
       "timestamp": 1786195101.0,
       "size": 9918926,
-      "stars": 1189,
+      "stars": 1190,
       "track": {
         "type": "GIT",
         "added": 1445340430.7142262,
@@ -764,7 +764,7 @@
       "added": 0,
       "timestamp": 1797328238.575483,
       "size": 3811633,
-      "stars": 80,
+      "stars": 81,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -1007,7 +1007,7 @@
         "service": true,
         "action": true
       },
-      "stars": 423,
+      "stars": 424,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -1332,7 +1332,7 @@
       "features": {
         "service": true
       },
-      "stars": 279,
+      "stars": 280,
       "track": {
         "type": "GIT",
         "added": 1723905223.0,
@@ -1546,7 +1546,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 43,
+      "stars": 44,
       "track": {
         "type": "GIT",
         "added": 1445340430.7142262,
@@ -1952,7 +1952,7 @@
         "post_mount": true,
         "boot_completed": true
       },
-      "stars": 2866,
+      "stars": 2867,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223,
@@ -2188,7 +2188,7 @@
         "sepolicy": true,
         "apks": true
       },
-      "stars": 6562,
+      "stars": 6563,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -2553,7 +2553,7 @@
         "zygisk": true,
         "webroot": true
       },
-      "stars": 2251,
+      "stars": 2252,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1716564516.209616,
@@ -2693,7 +2693,7 @@
         "sepolicy": true,
         "zygisk": true
       },
-      "stars": 26117,
+      "stars": 26133,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -2750,7 +2750,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 11572,
+      "stars": 11576,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
