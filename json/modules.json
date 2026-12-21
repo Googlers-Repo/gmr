@@ -9,7 +9,7 @@
   "description": "A collection of handy tools and tweaks for your Magisk-enabled Android device. If you're into customizing your phone, GMR makes it easy to find, download, and install Magisk modules that can enhance your device's functionality or add cool features.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797801530.758398
+    "timestamp": 1797828729.568368
   },
   "modules": [
     {
@@ -120,7 +120,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 525,
+      "stars": 526,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1732300923.536364,
@@ -680,7 +680,7 @@
       "verified": false,
       "timestamp": 1711830438.0,
       "size": 17029965,
-      "stars": 130,
+      "stars": 131,
       "track": {
         "type": "GIT",
         "added": 1706465625.561501,
@@ -1420,7 +1420,7 @@
       "features": {
         "post_mount": true
       },
-      "stars": 482,
+      "stars": 483,
       "track": {
         "type": "GIT",
         "added": null,
@@ -1952,7 +1952,7 @@
         "post_mount": true,
         "boot_completed": true
       },
-      "stars": 2866,
+      "stars": 2867,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223,
@@ -2494,7 +2494,7 @@
         "post_fs_data": true,
         "zygisk": true
       },
-      "stars": 2710,
+      "stars": 2709,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1733301165.0,
@@ -2693,7 +2693,7 @@
         "sepolicy": true,
         "zygisk": true
       },
-      "stars": 26202,
+      "stars": 26214,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -2750,7 +2750,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 11596,
+      "stars": 11598,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
