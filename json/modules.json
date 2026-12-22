@@ -9,7 +9,7 @@
   "description": "A collection of handy tools and tweaks for your Magisk-enabled Android device. If you're into customizing your phone, GMR makes it easy to find, download, and install Magisk modules that can enhance your device's functionality or add cool features.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797864136.022471
+    "timestamp": 1797898502.863099
   },
   "modules": [
     {
@@ -212,7 +212,7 @@
         "post_fs_data": true,
         "action": true
       },
-      "stars": 3598,
+      "stars": 3599,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -549,7 +549,7 @@
         "webroot": true,
         "boot_completed": true
       },
-      "stars": 1618,
+      "stars": 1619,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1733301165.0,
@@ -626,7 +626,7 @@
       "verified": false,
       "timestamp": 1786195101.0,
       "size": 9918926,
-      "stars": 1191,
+      "stars": 1190,
       "track": {
         "type": "GIT",
         "added": 1445340430.7142262,
@@ -732,8 +732,8 @@
     {
       "id": "cubic-adblock",
       "name": "Cubic-AdBlock",
-      "version": "v3.31",
-      "versionCode": 3031,
+      "version": "v3.32",
+      "versionCode": 3032,
       "author": "Vaz15k",
       "description": "A simple AdBlock based on the hosts file.",
       "verified": true,
@@ -762,8 +762,8 @@
       ],
       "readme": "https://raw.githubusercontent.com/Vaz15k/Cubic-AdBlock/cubic/docs/README.md",
       "added": 0,
-      "timestamp": 1797328238.575483,
-      "size": 3811633,
+      "timestamp": 1797898493.498577,
+      "size": 3815190,
       "stars": 81,
       "track": {
         "type": "ONLINE_JSON",
@@ -773,14 +773,6 @@
         "build_metadata": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/track.yaml"
       },
       "versions": [
-        {
-          "timestamp": 1794273663.237955,
-          "version": "v3.26",
-          "versionCode": 3026,
-          "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.26_3026.zip",
-          "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.26_3026.md",
-          "size": 3742026
-        },
         {
           "timestamp": 1794879943.85411,
           "version": "v3.27",
@@ -820,6 +812,14 @@
           "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.31_3031.zip",
           "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.31_3031.md",
           "size": 3811633
+        },
+        {
+          "timestamp": 1797898493.498577,
+          "version": "v3.32",
+          "versionCode": 3032,
+          "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.32_3032.zip",
+          "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.32_3032.md",
+          "size": 3815190
         }
       ]
     },
@@ -1420,7 +1420,7 @@
       "features": {
         "post_mount": true
       },
-      "stars": 484,
+      "stars": 485,
       "track": {
         "type": "GIT",
         "added": null,
@@ -1661,7 +1661,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 368,
+      "stars": 369,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -1952,7 +1952,7 @@
         "post_mount": true,
         "boot_completed": true
       },
-      "stars": 2869,
+      "stars": 2871,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223,
@@ -2120,7 +2120,7 @@
         "service": true,
         "webroot": true
       },
-      "stars": 656,
+      "stars": 657,
       "track": {
         "type": "GIT",
         "added": 1445340430.7142262,
@@ -2188,7 +2188,7 @@
         "sepolicy": true,
         "apks": true
       },
-      "stars": 6565,
+      "stars": 6568,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -2553,7 +2553,7 @@
         "zygisk": true,
         "webroot": true
       },
-      "stars": 2251,
+      "stars": 2252,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1716564516.209616,
@@ -2693,7 +2693,7 @@
         "sepolicy": true,
         "zygisk": true
       },
-      "stars": 26226,
+      "stars": 26239,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -2750,7 +2750,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 11618,
+      "stars": 11654,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,

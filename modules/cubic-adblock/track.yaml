@@ -1,6 +1,6 @@
 enable: true
 id: cubic-adblock
-last_update: 1797328238.575483
+last_update: 1797898493.498577
 manager:
   apatch: &id001
     require:
