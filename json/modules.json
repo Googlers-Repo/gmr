@@ -9,7 +9,7 @@
   "description": "A collection of handy tools and tweaks for your Magisk-enabled Android device. If you're into customizing your phone, GMR makes it easy to find, download, and install Magisk modules that can enhance your device's functionality or add cool features.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797898502.863099
+    "timestamp": 1797947073.694022
   },
   "modules": [
     {
@@ -120,7 +120,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 526,
+      "stars": 527,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1732300923.536364,
@@ -212,7 +212,7 @@
         "post_fs_data": true,
         "action": true
       },
-      "stars": 3599,
+      "stars": 3601,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -1007,7 +1007,7 @@
         "service": true,
         "action": true
       },
-      "stars": 424,
+      "stars": 425,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -1095,7 +1095,7 @@
         "webroot": true,
         "apks": true
       },
-      "stars": 477,
+      "stars": 478,
       "track": {
         "type": "GIT",
         "added": 1445340430.7142262,
@@ -1952,7 +1952,7 @@
         "post_mount": true,
         "boot_completed": true
       },
-      "stars": 2871,
+      "stars": 2873,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223,
@@ -2188,7 +2188,7 @@
         "sepolicy": true,
         "apks": true
       },
-      "stars": 6568,
+      "stars": 6569,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -2553,7 +2553,7 @@
         "zygisk": true,
         "webroot": true
       },
-      "stars": 2252,
+      "stars": 2254,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1716564516.209616,
@@ -2693,7 +2693,7 @@
         "sepolicy": true,
         "zygisk": true
       },
-      "stars": 26239,
+      "stars": 26256,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -2750,7 +2750,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 11654,
+      "stars": 11679,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
