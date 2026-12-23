@@ -9,7 +9,7 @@
   "description": "A collection of handy tools and tweaks for your Magisk-enabled Android device. If you're into customizing your phone, GMR makes it easy to find, download, and install Magisk modules that can enhance your device's functionality or add cool features.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798003796.483333
+    "timestamp": 1798032355.478435
   },
   "modules": [
     {
@@ -35,7 +35,7 @@
       "features": {
         "post_fs_data": true
       },
-      "stars": 615,
+      "stars": 616,
       "track": {
         "type": "GIT",
         "added": null,
@@ -1952,7 +1952,7 @@
         "post_mount": true,
         "boot_completed": true
       },
-      "stars": 2873,
+      "stars": 2875,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223,
@@ -2035,7 +2035,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 276,
+      "stars": 277,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -2693,7 +2693,7 @@
         "sepolicy": true,
         "zygisk": true
       },
-      "stars": 26274,
+      "stars": 26287,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -2750,7 +2750,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 11699,
+      "stars": 11716,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
