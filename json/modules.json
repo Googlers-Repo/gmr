@@ -9,7 +9,7 @@
   "description": "A collection of handy tools and tweaks for your Magisk-enabled Android device. If you're into customizing your phone, GMR makes it easy to find, download, and install Magisk modules that can enhance your device's functionality or add cool features.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798508270.257235
+    "timestamp": 1798555611.473466
   },
   "modules": [
     {
@@ -212,7 +212,7 @@
         "post_fs_data": true,
         "action": true
       },
-      "stars": 3613,
+      "stars": 3612,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -626,7 +626,7 @@
       "verified": false,
       "timestamp": 1786195101.0,
       "size": 9918926,
-      "stars": 1190,
+      "stars": 1192,
       "track": {
         "type": "GIT",
         "added": 1445340430.7142262,
@@ -732,8 +732,8 @@
     {
       "id": "cubic-adblock",
       "name": "Cubic-AdBlock",
-      "version": "v3.32",
-      "versionCode": 3032,
+      "version": "v3.33",
+      "versionCode": 3033,
       "author": "Vaz15k",
       "description": "A simple AdBlock based on the hosts file.",
       "verified": true,
@@ -762,8 +762,8 @@
       ],
       "readme": "https://raw.githubusercontent.com/Vaz15k/Cubic-AdBlock/cubic/docs/README.md",
       "added": 0,
-      "timestamp": 1797898493.498577,
-      "size": 3815190,
+      "timestamp": 1798555603.053693,
+      "size": 3773929,
       "stars": 81,
       "track": {
         "type": "ONLINE_JSON",
@@ -773,14 +773,6 @@
         "build_metadata": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/track.yaml"
       },
       "versions": [
-        {
-          "timestamp": 1794879943.85411,
-          "version": "v3.27",
-          "versionCode": 3027,
-          "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.27_3027.zip",
-          "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.27_3027.md",
-          "size": 3729174
-        },
         {
           "timestamp": 1795477123.251547,
           "version": "v3.28",
@@ -820,6 +812,14 @@
           "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.32_3032.zip",
           "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.32_3032.md",
           "size": 3815190
+        },
+        {
+          "timestamp": 1798555603.053693,
+          "version": "v3.33",
+          "versionCode": 3033,
+          "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.33_3033.zip",
+          "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.33_3033.md",
+          "size": 3773929
         }
       ]
     },
@@ -1952,7 +1952,7 @@
         "post_mount": true,
         "boot_completed": true
       },
-      "stars": 2892,
+      "stars": 2891,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223,
@@ -2035,7 +2035,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 277,
+      "stars": 279,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -2188,7 +2188,7 @@
         "sepolicy": true,
         "apks": true
       },
-      "stars": 6585,
+      "stars": 6584,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -2494,7 +2494,7 @@
         "post_fs_data": true,
         "zygisk": true
       },
-      "stars": 2720,
+      "stars": 2721,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1733301165.0,
@@ -2693,7 +2693,7 @@
         "sepolicy": true,
         "zygisk": true
       },
-      "stars": 26476,
+      "stars": 26498,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -2717,8 +2717,8 @@
     {
       "id": "zygisksu",
       "name": "Zygisk Next",
-      "version": "1.5.2 (864-a4a72ce-release)",
-      "versionCode": 864,
+      "version": "1.5.4 (905-8e766fa-release)",
+      "versionCode": 905,
       "author": "LSPosed Developers",
       "description": "Standalone implementation of Zygisk.",
       "manager": {
@@ -2734,8 +2734,8 @@
       },
       "verified": false,
       "added": 0,
-      "timestamp": 1791901439.0,
-      "size": 6714344,
+      "timestamp": 1798539977.0,
+      "size": 7203196,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -2750,7 +2750,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 11860,
+      "stars": 11887,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -2761,14 +2761,6 @@
         "build_metadata": "https://gr.dergoogler.com/gmr/modules/zygisksu/track.yaml"
       },
       "versions": [
-        {
-          "timestamp": 1784202620.0,
-          "version": "1.4.3 (817-e815170-release)",
-          "versionCode": 817,
-          "zipUrl": "https://gr.dergoogler.com/gmr/modules/zygisksu/1.4.3_817-e815170-release.zip",
-          "changelog": "https://gr.dergoogler.com/gmr/modules/zygisksu/1.4.3_817-e815170-release.md",
-          "size": 7306746
-        },
         {
           "timestamp": 1785584537.0,
           "version": "1.4.4 (831-98fd9c6-release)",
@@ -2808,6 +2800,14 @@
           "zipUrl": "https://gr.dergoogler.com/gmr/modules/zygisksu/1.5.2_864-a4a72ce-release.zip",
           "changelog": "https://gr.dergoogler.com/gmr/modules/zygisksu/1.5.2_864-a4a72ce-release.md",
           "size": 6714344
+        },
+        {
+          "timestamp": 1798539977.0,
+          "version": "1.5.4 (905-8e766fa-release)",
+          "versionCode": 905,
+          "zipUrl": "https://gr.dergoogler.com/gmr/modules/zygisksu/1.5.4_905-8e766fa-release.zip",
+          "changelog": "https://gr.dergoogler.com/gmr/modules/zygisksu/1.5.4_905-8e766fa-release.md",
+          "size": 7203196
         }
       ]
     }

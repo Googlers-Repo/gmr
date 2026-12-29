@@ -3,14 +3,6 @@
   "timestamp": 1735825712.0,
   "versions": [
     {
-      "timestamp": 1784202620.0,
-      "version": "1.4.3 (817-e815170-release)",
-      "versionCode": 817,
-      "zipUrl": "https://gr.dergoogler.com/gmr/modules/zygisksu/1.4.3_817-e815170-release.zip",
-      "changelog": "https://gr.dergoogler.com/gmr/modules/zygisksu/1.4.3_817-e815170-release.md",
-      "size": 7306746
-    },
-    {
       "timestamp": 1785584537.0,
       "version": "1.4.4 (831-98fd9c6-release)",
       "versionCode": 831,
@@ -49,6 +41,14 @@
       "zipUrl": "https://gr.dergoogler.com/gmr/modules/zygisksu/1.5.2_864-a4a72ce-release.zip",
       "changelog": "https://gr.dergoogler.com/gmr/modules/zygisksu/1.5.2_864-a4a72ce-release.md",
       "size": 6714344
+    },
+    {
+      "timestamp": 1798539977.0,
+      "version": "1.5.4 (905-8e766fa-release)",
+      "versionCode": 905,
+      "zipUrl": "https://gr.dergoogler.com/gmr/modules/zygisksu/1.5.4_905-8e766fa-release.zip",
+      "changelog": "https://gr.dergoogler.com/gmr/modules/zygisksu/1.5.4_905-8e766fa-release.md",
+      "size": 7203196
     }
   ]
 }
